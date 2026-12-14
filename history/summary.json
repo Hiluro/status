@@ -23,18 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "integrations",
     "status": "up",
-    "uptime": "12.23%",
-    "uptimeDay": "12.23%",
-    "uptimeWeek": "12.23%",
-    "uptimeMonth": "12.23%",
-    "uptimeYear": "12.23%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 209,
     "timeDay": 209,
     "timeWeek": 209,
     "timeMonth": 209,
     "timeYear": 209,
-    "dailyMinutesDown": {
-      "2026-12-14": 2
-    }
+    "dailyMinutesDown": {}
   }
 ]
