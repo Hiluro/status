@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Panel",
+    "url": "https://platform.hiluro.com/api/health/ready",
+    "icon": "https://icons.duckduckgo.com/ip3/platform.hiluro.com.ico",
+    "slug": "panel",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 759,
+    "timeDay": 759,
+    "timeWeek": 759,
+    "timeMonth": 759,
+    "timeYear": 759,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Integrations",
+    "url": "$GATEWAY_HEALTH_URL",
+    "icon": "https://icons.duckduckgo.com/ip3/null.ico",
+    "slug": "integrations",
+    "status": "down",
+    "uptime": "63.04%",
+    "uptimeDay": "63.04%",
+    "uptimeWeek": "63.04%",
+    "uptimeMonth": "63.04%",
+    "uptimeYear": "63.04%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {
+      "2026-12-14": 0
+    }
+  }
+]
