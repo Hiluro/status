@@ -11,7 +11,7 @@ sites:
     url: $GATEWAY_HEALTH_URL
 
 status-website:
-  baseUrl: /status
+  cname: status.hiluro.com
   name: Hiluro status
   introTitle: "**Hiluro status**"
   introMessage: Live availability of the Hiluro panel and integrations.
