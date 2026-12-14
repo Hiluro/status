@@ -1,7 +1,7 @@
 url: $GATEWAY_HEALTH_URL
 status: up
 code: 200
-responseTime: 56
-lastUpdated: 2026-12-14T16:39:57.596Z
+responseTime: 266
+lastUpdated: 2026-12-14T17:49:41.300Z
 startTime: 2026-12-14T16:36:59.573Z
 generator: Upptime <https://github.com/upptime/upptime>
