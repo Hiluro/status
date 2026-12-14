@@ -22,19 +22,19 @@
     "url": "$GATEWAY_HEALTH_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "integrations",
-    "status": "down",
-    "uptime": "44.29%",
-    "uptimeDay": "44.29%",
-    "uptimeWeek": "44.29%",
-    "uptimeMonth": "44.29%",
-    "uptimeYear": "44.29%",
-    "time": 0,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 0,
-    "timeYear": 0,
+    "status": "up",
+    "uptime": "12.23%",
+    "uptimeDay": "12.23%",
+    "uptimeWeek": "12.23%",
+    "uptimeMonth": "12.23%",
+    "uptimeYear": "12.23%",
+    "time": 209,
+    "timeDay": 209,
+    "timeWeek": 209,
+    "timeMonth": 209,
+    "timeYear": 209,
     "dailyMinutesDown": {
-      "2026-12-14": 0
+      "2026-12-14": 2
     }
   }
 ]
